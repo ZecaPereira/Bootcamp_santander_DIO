@@ -13,4 +13,4 @@ public class exercicio1 {
         scanner.close();
 
     }
-}
+};
